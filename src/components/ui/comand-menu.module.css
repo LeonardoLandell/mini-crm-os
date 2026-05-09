@@ -1,0 +1,75 @@
+.command {
+  width: 100%;
+}
+
+.inputWrapper {
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 0 20px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+  color: #94a3b8;
+}
+
+.input {
+  flex: 1;
+
+  background: transparent;
+  border: none;
+  outline: none;
+
+  color: white;
+
+  font-size: 15px;
+}
+
+.list {
+  padding: 10px;
+}
+
+.empty {
+  padding: 20px;
+
+  color: #64748b;
+}
+
+.item {
+  height: 48px;
+
+  border-radius: 14px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 0 14px;
+
+  color: #cbd5e1;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.item:hover {
+  background: rgba(255, 255, 255, 0.06);
+
+  color: white;
+}
+
+.list :global([cmdk-group-heading]) {
+  padding: 14px 14px 8px;
+
+  color: #64748b;
+
+  font-size: 12px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.08em;
+}
